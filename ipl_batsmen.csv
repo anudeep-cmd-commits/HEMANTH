@@ -1,0 +1,11 @@
+player_id,player_name,team,matches,runs,highest_score,average,strike_rate,centuries,fifties,fours,sixes
+1,Virat Kohli,RCB,237,7263,113,37.,234
+2,Rohit Sharma,MI,243,6211,109,30.30,130.04,1,42,554,257
+3,David Warner,SRH/DC,176,6397,126,41.54,139.91,4,61,647,226
+4,Suresh Raina,CSK,205,5528,100,32.51,136.76,1,39,506,203
+5,AB de Villiers,RCB,184,5162,133,39.71,151.69,3,40,413,251
+6,MS Dhoni,CSK,250,5082,84,38.79,135.92,0,24,346,229
+7,Chris Gayle,RCB/PBKS/KKR,142,4965,175,39.72,148.96,6,31,405,357
+8,Shikhar Dhawan,DC/SRH/PBKS/MI,217,6617,106,35.11,126.53,2,50,750,148
+9,KL Rahul,LSG/PBKS/RCB,118,4163,132,46.74,134.42,4,33,353,168
+10,Kane Williamson,SRH,77,2101,89,36.22,126.03,0,18,187,52
